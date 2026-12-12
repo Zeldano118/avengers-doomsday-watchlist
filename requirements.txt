@@ -1,0 +1,5 @@
+pandas
+networkx
+matplotlib
+adjustText
+pulp==3.3.2

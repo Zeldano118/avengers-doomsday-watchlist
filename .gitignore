@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Font the notebooks download at runtime
+Oswald.ttf
+
+# OS files
+desktop.ini
+Thumbs.db
+.DS_Store
