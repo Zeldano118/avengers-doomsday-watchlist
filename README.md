@@ -4,6 +4,8 @@ Before *Avengers: Doomsday*, Joe Russo told The Times that all you really need t
 
 ![Hours each watchlist takes, with the share of characters and plot scenes it covers](figures/list_hours.png)
 
+Want to see who connects to whom? There's an [interactive version of the character network](https://public.flourish.studio/visualisation/31227638/) on Flourish.
+
 ## What I found
 
 - Russo's picks take 13.3 hours and introduce 7 of the 36 confirmed characters (19%). If "Endgame" means the 2026 Encore cut, they also catch 4 of the 7 setup scenes.
