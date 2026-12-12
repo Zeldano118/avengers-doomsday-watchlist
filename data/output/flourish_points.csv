@@ -1,5 +1,5 @@
 id,kind,group,links
-Victor Von Doom / Doctor Doom,character,Villain,4
+Victor Von Doom / Doctor Doom,character,Doctor Doom,4
 Steve Rogers,character,Avengers,13
 Thor,character,Avengers,11
 Love,character,Avengers,2
@@ -22,89 +22,89 @@ Hank McCoy / Beast,character,X-Men,9
 Kurt Wagner / Nightcrawler,character,X-Men,5
 Raven Darkholme / Mystique,character,X-Men,8
 Remy LeBeau / Gambit,character,X-Men,3
-Yelena Belova,character,Thunderbolts,6
-Bucky Barnes / The Winter Soldier,character,Thunderbolts,12
-John Walker / U.S. Agent,character,Thunderbolts,3
-Alexei Shostakov / Red Guardian,character,Thunderbolts,3
-Ava Starr / Ghost,character,Thunderbolts,3
-Bob Reynolds / Sentry,character,Thunderbolts,2
-Shuri / Black Panther,character,Wakanda & Talokan,6
-M'Baku,character,Wakanda & Talokan,6
-Namor,character,Wakanda & Talokan,2
-Namora,character,Wakanda & Talokan,2
-Attuma,character,Wakanda & Talokan,2
-Loki,character,TVA,11
-Mobius,character,TVA,5
-Ouroboros (O.B.),character,TVA,3
-Casey,character,TVA,4
-Miss Minutes,character,TVA,4
+Yelena Belova,character,Other characters,6
+Bucky Barnes / The Winter Soldier,character,Other characters,12
+John Walker / U.S. Agent,character,Other characters,3
+Alexei Shostakov / Red Guardian,character,Other characters,3
+Ava Starr / Ghost,character,Other characters,3
+Bob Reynolds / Sentry,character,Other characters,2
+Shuri / Black Panther,character,Other characters,6
+M'Baku,character,Other characters,6
+Namor,character,Other characters,2
+Namora,character,Other characters,2
+Attuma,character,Other characters,2
+Loki,character,Other characters,11
+Mobius,character,Other characters,5
+Ouroboros (O.B.),character,Other characters,3
+Casey,character,Other characters,4
+Miss Minutes,character,Other characters,4
 Bruce Banner / Hulk,character,Avengers,13
 Wanda Maximoff / Scarlet Witch,character,Avengers,10
-Stephen Strange / Doctor Strange,character,Mystic Arts,9
-Wong,character,Mystic Arts,10
+Stephen Strange / Doctor Strange,character,Other characters,9
+Wong,character,Other characters,10
 Carol Danvers / Captain Marvel,character,Avengers,7
-Peter Parker / Spider-Man,character,Spider-Man,10
+Peter Parker / Spider-Man,character,Other characters,10
 Wade Wilson / Deadpool,character,X-Men,5
 Logan / Wolverine,character,X-Men,11
-Peter Parker / Spider-Man (Raimi),character,Spider-Man,5
-X-Men,title,title,5
-Spider-Man,title,title,1
-X2: X-Men United,title,title,7
-Spider-Man 2,title,title,1
-X-Men: The Last Stand,title,title,6
-Spider-Man 3,title,title,1
-The Incredible Hulk,title,title,1
-X-Men Origins: Wolverine,title,title,5
-Thor (2011),title,title,2
-Captain America: The First Avenger,title,title,3
-X-Men: First Class,title,title,5
-The Avengers,title,title,4
-Thor: The Dark World,title,title,3
-The Wolverine,title,title,3
-Marvel One-Shot: Agent Carter,title,title,1
-Captain America: The Winter Soldier,title,title,5
-X-Men: Days of Future Past,title,title,6
-Agents of S.H.I.E.L.D. Season 2,title,title,1
-Agent Carter Season 1,title,title,1
-Avengers: Age of Ultron,title,title,6
-Ant-Man,title,title,6
-Deadpool,title,title,1
-Agent Carter Season 2,title,title,1
-Captain America: Civil War,title,title,6
-X-Men: Apocalypse,title,title,7
-Doctor Strange,title,title,3
-Logan,title,title,2
-Spider-Man: Homecoming,title,title,2
-Thor: Ragnarok,title,title,4
-Black Panther,title,title,3
-Avengers: Infinity War,title,title,12
-Deadpool 2,title,title,5
-Ant-Man and the Wasp,title,title,3
-Captain Marvel,title,title,3
-Avengers: Endgame,title,title,16
-Dark Phoenix,title,title,6
-Spider-Man: Far From Home,title,title,1
-WandaVision,title,title,1
-The Falcon and the Winter Soldier,title,title,4
-Black Widow,title,title,2
-Loki Season 1,title,title,4
-Shang-Chi and the Legend of the Ten Rings,title,title,4
-Hawkeye,title,title,2
-Spider-Man: No Way Home,title,title,4
-Doctor Strange in the Multiverse of Madness,title,title,6
-Ms. Marvel,title,title,1
-Thor: Love and Thunder,title,title,2
-She-Hulk: Attorney at Law,title,title,2
-Black Panther: Wakanda Forever,title,title,5
-Ant-Man and the Wasp: Quantumania,title,title,4
-Loki Season 2,title,title,5
-The Marvels,title,title,2
-Deadpool & Wolverine,title,title,4
-Captain America: Brave New World,title,title,3
-Thunderbolts*,title,title,6
-The Fantastic Four: First Steps,title,title,5
-Spider-Man: Brand New Day,title,title,3
-Avengers: Endgame Encore,title,title,21
-VisionQuest,title,title,2
-Spider-Man: [Brand New] Brand New Day,title,title,5
-Avengers: Doomsday,target,target,48
+Peter Parker / Spider-Man (Raimi),character,Other characters,5
+X-Men,title,Marvel titles,5
+Spider-Man,title,Marvel titles,1
+X2: X-Men United,title,Marvel titles,7
+Spider-Man 2,title,Marvel titles,1
+X-Men: The Last Stand,title,Marvel titles,6
+Spider-Man 3,title,Marvel titles,1
+The Incredible Hulk,title,Marvel titles,1
+X-Men Origins: Wolverine,title,Marvel titles,5
+Thor (2011),title,Marvel titles,2
+Captain America: The First Avenger,title,Marvel titles,3
+X-Men: First Class,title,Marvel titles,5
+The Avengers,title,Marvel titles,4
+Thor: The Dark World,title,Marvel titles,3
+The Wolverine,title,Marvel titles,3
+Marvel One-Shot: Agent Carter,title,Marvel titles,1
+Captain America: The Winter Soldier,title,Marvel titles,5
+X-Men: Days of Future Past,title,Marvel titles,6
+Agents of S.H.I.E.L.D. Season 2,title,Marvel titles,1
+Agent Carter Season 1,title,Marvel titles,1
+Avengers: Age of Ultron,title,Marvel titles,6
+Ant-Man,title,Marvel titles,6
+Deadpool,title,Marvel titles,1
+Agent Carter Season 2,title,Marvel titles,1
+Captain America: Civil War,title,Marvel titles,6
+X-Men: Apocalypse,title,Marvel titles,7
+Doctor Strange,title,Marvel titles,3
+Logan,title,Marvel titles,2
+Spider-Man: Homecoming,title,Marvel titles,2
+Thor: Ragnarok,title,Marvel titles,4
+Black Panther,title,Marvel titles,3
+Avengers: Infinity War,title,Marvel titles,12
+Deadpool 2,title,Marvel titles,5
+Ant-Man and the Wasp,title,Marvel titles,3
+Captain Marvel,title,Marvel titles,3
+Avengers: Endgame,title,Marvel titles,16
+Dark Phoenix,title,Marvel titles,6
+Spider-Man: Far From Home,title,Marvel titles,1
+WandaVision,title,Marvel titles,1
+The Falcon and the Winter Soldier,title,Marvel titles,4
+Black Widow,title,Marvel titles,2
+Loki Season 1,title,Marvel titles,4
+Shang-Chi and the Legend of the Ten Rings,title,Marvel titles,4
+Hawkeye,title,Marvel titles,2
+Spider-Man: No Way Home,title,Marvel titles,4
+Doctor Strange in the Multiverse of Madness,title,Marvel titles,6
+Ms. Marvel,title,Marvel titles,1
+Thor: Love and Thunder,title,Marvel titles,2
+She-Hulk: Attorney at Law,title,Marvel titles,2
+Black Panther: Wakanda Forever,title,Marvel titles,5
+Ant-Man and the Wasp: Quantumania,title,Marvel titles,4
+Loki Season 2,title,Marvel titles,5
+The Marvels,title,Marvel titles,2
+Deadpool & Wolverine,title,Marvel titles,4
+Captain America: Brave New World,title,Marvel titles,3
+Thunderbolts*,title,Marvel titles,6
+The Fantastic Four: First Steps,title,Marvel titles,5
+Spider-Man: Brand New Day,title,Marvel titles,3
+Avengers: Endgame Encore,title,Marvel titles,21
+VisionQuest,title,Marvel titles,2
+Spider-Man: [Brand New] Brand New Day,title,Marvel titles,5
+Avengers: Doomsday,target,Avengers: Doomsday,48
