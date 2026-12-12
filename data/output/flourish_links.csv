@@ -1,294 +1,294 @@
 source,target,level
-char:doctor_doom,title:fantastic_four_first_steps,0
-char:doctor_doom,title:avengers_endgame_encore,0
-char:doctor_doom,title:visionquest,0
-char:doctor_doom,title:avengers_doomsday,2
-char:steve_rogers,title:captain_america_first_avenger,2
-char:steve_rogers,title:avengers,2
-char:steve_rogers,title:thor_dark_world,0
-char:steve_rogers,title:captain_america_winter_soldier,2
-char:steve_rogers,title:ant_man,0
-char:steve_rogers,title:avengers_age_of_ultron,2
-char:steve_rogers,title:captain_america_civil_war,2
-char:steve_rogers,title:spider_man_homecoming,0
-char:steve_rogers,title:avengers_infinity_war,1
-char:steve_rogers,title:avengers_endgame,2
-char:steve_rogers,title:captain_marvel,0
-char:steve_rogers,title:avengers_endgame_encore,2
-char:steve_rogers,title:avengers_doomsday,2
-char:thor,title:thor,2
-char:thor,title:avengers,2
-char:thor,title:thor_dark_world,2
-char:thor,title:avengers_age_of_ultron,2
-char:thor,title:doctor_strange,0
-char:thor,title:thor_ragnarok,2
-char:thor,title:avengers_infinity_war,2
-char:thor,title:avengers_endgame,2
-char:thor,title:thor_love_and_thunder,2
-char:thor,title:avengers_endgame_encore,2
-char:thor,title:avengers_doomsday,2
-char:love,title:thor_love_and_thunder,1
-char:love,title:avengers_doomsday,2
-char:sam_wilson,title:captain_america_winter_soldier,1
-char:sam_wilson,title:ant_man,1
-char:sam_wilson,title:avengers_age_of_ultron,0
-char:sam_wilson,title:captain_america_civil_war,1
-char:sam_wilson,title:avengers_infinity_war,1
-char:sam_wilson,title:avengers_endgame,1
-char:sam_wilson,title:falcon_and_winter_soldier,2
-char:sam_wilson,title:captain_america_brave_new_world,2
-char:sam_wilson,title:avengers_endgame_encore,1
-char:sam_wilson,title:avengers_doomsday,2
-char:scott_lang,title:ant_man,2
-char:scott_lang,title:captain_america_civil_war,1
-char:scott_lang,title:ant_man_and_the_wasp,2
-char:scott_lang,title:avengers_endgame,2
-char:scott_lang,title:ant_man_quantumania,2
-char:scott_lang,title:avengers_endgame_encore,2
-char:scott_lang,title:avengers_doomsday,2
-char:cassie_lang,title:ant_man,1
-char:cassie_lang,title:ant_man_and_the_wasp,1
-char:cassie_lang,title:avengers_endgame,0
-char:cassie_lang,title:ant_man_quantumania,2
-char:cassie_lang,title:avengers_endgame_encore,0
-char:cassie_lang,title:avengers_doomsday,2
-char:joaquin_torres,title:falcon_and_winter_soldier,1
-char:joaquin_torres,title:captain_america_brave_new_world,1
-char:joaquin_torres,title:avengers_doomsday,2
-char:kate_bishop,title:hawkeye,2
-char:kate_bishop,title:avengers_doomsday,2
-char:peggy_carter,title:captain_america_first_avenger,2
-char:peggy_carter,title:one_shot_agent_carter,2
-char:peggy_carter,title:agents_of_shield_s2,0
-char:peggy_carter,title:captain_america_winter_soldier,0
-char:peggy_carter,title:agent_carter_s1,2
-char:peggy_carter,title:ant_man,0
-char:peggy_carter,title:avengers_age_of_ultron,0
-char:peggy_carter,title:agent_carter_s2,2
-char:peggy_carter,title:avengers_endgame,1
-char:peggy_carter,title:doctor_strange_multiverse_of_madness,1
-char:peggy_carter,title:avengers_endgame_encore,1
-char:peggy_carter,title:avengers_doomsday,2
-char:steve_rogers_son,title:avengers_doomsday,2
-char:shang_chi,title:shang_chi,2
-char:shang_chi,title:avengers_doomsday,2
-char:reed_richards,title:doctor_strange_multiverse_of_madness,1
-char:reed_richards,title:fantastic_four_first_steps,2
-char:reed_richards,title:avengers_doomsday,2
-char:sue_storm,title:fantastic_four_first_steps,2
-char:sue_storm,title:avengers_doomsday,2
-char:johnny_storm,title:deadpool_and_wolverine,1
-char:johnny_storm,title:fantastic_four_first_steps,2
-char:johnny_storm,title:avengers_doomsday,2
-char:ben_grimm,title:fantastic_four_first_steps,2
-char:ben_grimm,title:avengers_doomsday,2
-char:charles_xavier,title:x_men,2
-char:charles_xavier,title:x2,1
-char:charles_xavier,title:x_men_last_stand,1
-char:charles_xavier,title:x_men_origins_wolverine,0
-char:charles_xavier,title:x_men_first_class,2
-char:charles_xavier,title:the_wolverine,0
-char:charles_xavier,title:x_men_days_of_future_past,2
-char:charles_xavier,title:x_men_apocalypse,2
-char:charles_xavier,title:logan,2
-char:charles_xavier,title:deadpool_2,0
-char:charles_xavier,title:x_men_dark_phoenix,2
-char:charles_xavier,title:doctor_strange_multiverse_of_madness,1
-char:charles_xavier,title:avengers_doomsday,2
-char:erik_lehnsherr,title:x_men,2
-char:erik_lehnsherr,title:x2,2
-char:erik_lehnsherr,title:x_men_last_stand,2
-char:erik_lehnsherr,title:x_men_first_class,2
-char:erik_lehnsherr,title:the_wolverine,0
-char:erik_lehnsherr,title:x_men_days_of_future_past,2
-char:erik_lehnsherr,title:x_men_apocalypse,2
-char:erik_lehnsherr,title:x_men_dark_phoenix,1
-char:erik_lehnsherr,title:avengers_doomsday,2
-char:scott_summers,title:x_men,1
-char:scott_summers,title:x2,1
-char:scott_summers,title:x_men_last_stand,1
-char:scott_summers,title:x_men_origins_wolverine,0
-char:scott_summers,title:x_men_days_of_future_past,0
-char:scott_summers,title:x_men_apocalypse,2
-char:scott_summers,title:deadpool_2,0
-char:scott_summers,title:x_men_dark_phoenix,1
-char:scott_summers,title:avengers_doomsday,2
-char:hank_mccoy,title:x2,0
-char:hank_mccoy,title:x_men_last_stand,1
-char:hank_mccoy,title:x_men_first_class,2
-char:hank_mccoy,title:x_men_days_of_future_past,1
-char:hank_mccoy,title:x_men_apocalypse,1
-char:hank_mccoy,title:deadpool_2,0
-char:hank_mccoy,title:x_men_dark_phoenix,1
-char:hank_mccoy,title:the_marvels,0
-char:hank_mccoy,title:avengers_doomsday,2
-char:kurt_wagner,title:x2,2
-char:kurt_wagner,title:x_men_apocalypse,1
-char:kurt_wagner,title:deadpool_2,0
-char:kurt_wagner,title:x_men_dark_phoenix,1
-char:kurt_wagner,title:avengers_doomsday,2
-char:mystique,title:x_men,1
-char:mystique,title:x2,1
-char:mystique,title:x_men_last_stand,1
-char:mystique,title:x_men_first_class,2
-char:mystique,title:x_men_days_of_future_past,2
-char:mystique,title:x_men_apocalypse,2
-char:mystique,title:x_men_dark_phoenix,1
-char:mystique,title:avengers_doomsday,2
-char:gambit,title:x_men_origins_wolverine,1
-char:gambit,title:deadpool_and_wolverine,1
-char:gambit,title:avengers_doomsday,2
-char:yelena_belova,title:black_widow,2
-char:yelena_belova,title:hawkeye,1
-char:yelena_belova,title:thunderbolts,2
-char:yelena_belova,title:spider_man_brand_new_day,1
-char:yelena_belova,title:spider_man_brand_new_day_rerelease,1
-char:yelena_belova,title:avengers_doomsday,2
-char:bucky_barnes,title:captain_america_first_avenger,1
-char:bucky_barnes,title:captain_america_winter_soldier,2
-char:bucky_barnes,title:ant_man,0
-char:bucky_barnes,title:captain_america_civil_war,2
-char:bucky_barnes,title:avengers_infinity_war,1
-char:bucky_barnes,title:black_panther,0
-char:bucky_barnes,title:avengers_endgame,0
-char:bucky_barnes,title:falcon_and_winter_soldier,2
-char:bucky_barnes,title:captain_america_brave_new_world,0
-char:bucky_barnes,title:thunderbolts,1
-char:bucky_barnes,title:avengers_endgame_encore,0
-char:bucky_barnes,title:avengers_doomsday,2
-char:john_walker,title:falcon_and_winter_soldier,2
-char:john_walker,title:thunderbolts,1
-char:john_walker,title:avengers_doomsday,2
-char:alexei_shostakov,title:black_widow,1
-char:alexei_shostakov,title:thunderbolts,2
-char:alexei_shostakov,title:avengers_doomsday,2
-char:ava_starr,title:ant_man_and_the_wasp,2
-char:ava_starr,title:thunderbolts,1
-char:ava_starr,title:avengers_doomsday,2
-char:bob_reynolds,title:thunderbolts,2
-char:bob_reynolds,title:avengers_doomsday,2
-char:shuri,title:avengers_infinity_war,1
-char:shuri,title:black_panther,2
-char:shuri,title:avengers_endgame,0
-char:shuri,title:black_panther_wakanda_forever,2
-char:shuri,title:avengers_endgame_encore,0
-char:shuri,title:avengers_doomsday,2
-char:mbaku,title:avengers_infinity_war,1
-char:mbaku,title:black_panther,1
-char:mbaku,title:avengers_endgame,0
-char:mbaku,title:black_panther_wakanda_forever,1
-char:mbaku,title:avengers_endgame_encore,0
-char:mbaku,title:avengers_doomsday,2
-char:namor,title:black_panther_wakanda_forever,2
-char:namor,title:avengers_doomsday,2
-char:namora,title:black_panther_wakanda_forever,1
-char:namora,title:avengers_doomsday,2
-char:attuma,title:black_panther_wakanda_forever,1
-char:attuma,title:avengers_doomsday,2
-char:loki,title:thor,2
-char:loki,title:avengers,2
-char:loki,title:thor_dark_world,2
-char:loki,title:thor_ragnarok,2
-char:loki,title:avengers_infinity_war,1
-char:loki,title:avengers_endgame,0
-char:loki,title:loki_s1,2
-char:loki,title:ant_man_quantumania,0
-char:loki,title:loki_s2,2
-char:loki,title:avengers_endgame_encore,1
-char:loki,title:avengers_doomsday,2
-char:mobius,title:loki_s1,2
-char:mobius,title:ant_man_quantumania,0
-char:mobius,title:loki_s2,2
-char:mobius,title:avengers_endgame_encore,0
-char:mobius,title:avengers_doomsday,2
-char:ouroboros,title:loki_s2,1
-char:ouroboros,title:avengers_endgame_encore,0
-char:ouroboros,title:avengers_doomsday,2
-char:casey,title:loki_s1,1
-char:casey,title:loki_s2,1
-char:casey,title:avengers_endgame_encore,0
-char:casey,title:avengers_doomsday,2
-char:miss_minutes,title:loki_s1,1
-char:miss_minutes,title:loki_s2,1
-char:miss_minutes,title:avengers_endgame_encore,0
-char:miss_minutes,title:avengers_doomsday,2
-char:bruce_banner,title:incredible_hulk,2
-char:bruce_banner,title:avengers,2
-char:bruce_banner,title:avengers_age_of_ultron,2
-char:bruce_banner,title:thor_ragnarok,2
-char:bruce_banner,title:avengers_infinity_war,1
-char:bruce_banner,title:avengers_endgame,2
-char:bruce_banner,title:captain_marvel,0
-char:bruce_banner,title:shang_chi,0
-char:bruce_banner,title:she_hulk,1
-char:bruce_banner,title:avengers_endgame_encore,2
-char:bruce_banner,title:spider_man_brand_new_day,1
-char:bruce_banner,title:spider_man_brand_new_day_rerelease,1
-char:bruce_banner,title:avengers_doomsday,2
-char:wanda_maximoff,title:captain_america_winter_soldier,0
-char:wanda_maximoff,title:avengers_age_of_ultron,2
-char:wanda_maximoff,title:captain_america_civil_war,1
-char:wanda_maximoff,title:avengers_infinity_war,1
-char:wanda_maximoff,title:avengers_endgame,1
-char:wanda_maximoff,title:wandavision,2
-char:wanda_maximoff,title:doctor_strange_multiverse_of_madness,2
-char:wanda_maximoff,title:avengers_endgame_encore,1
-char:wanda_maximoff,title:visionquest,0
-char:wanda_maximoff,title:avengers_doomsday,2
-char:stephen_strange,title:doctor_strange,2
-char:stephen_strange,title:thor_ragnarok,1
-char:stephen_strange,title:avengers_infinity_war,2
-char:stephen_strange,title:avengers_endgame,1
-char:stephen_strange,title:spider_man_no_way_home,1
-char:stephen_strange,title:doctor_strange_multiverse_of_madness,2
-char:stephen_strange,title:avengers_endgame_encore,1
-char:stephen_strange,title:spider_man_brand_new_day_rerelease,0
-char:stephen_strange,title:avengers_doomsday,2
-char:wong,title:doctor_strange,1
-char:wong,title:avengers_infinity_war,1
-char:wong,title:avengers_endgame,0
-char:wong,title:shang_chi,0
-char:wong,title:spider_man_no_way_home,1
-char:wong,title:doctor_strange_multiverse_of_madness,1
-char:wong,title:she_hulk,1
-char:wong,title:avengers_endgame_encore,0
-char:wong,title:spider_man_brand_new_day_rerelease,0
-char:wong,title:avengers_doomsday,2
-char:carol_danvers,title:avengers_endgame,1
-char:carol_danvers,title:captain_marvel,2
-char:carol_danvers,title:shang_chi,0
-char:carol_danvers,title:ms_marvel,0
-char:carol_danvers,title:the_marvels,2
-char:carol_danvers,title:avengers_endgame_encore,1
-char:carol_danvers,title:avengers_doomsday,2
-char:peter_parker,title:captain_america_civil_war,1
-char:peter_parker,title:spider_man_homecoming,2
-char:peter_parker,title:avengers_infinity_war,1
-char:peter_parker,title:avengers_endgame,1
-char:peter_parker,title:spider_man_far_from_home,2
-char:peter_parker,title:spider_man_no_way_home,2
-char:peter_parker,title:avengers_endgame_encore,1
-char:peter_parker,title:spider_man_brand_new_day,2
-char:peter_parker,title:spider_man_brand_new_day_rerelease,2
-char:peter_parker,title:avengers_doomsday,2
-char:deadpool,title:x_men_origins_wolverine,1
-char:deadpool,title:deadpool,2
-char:deadpool,title:deadpool_2,2
-char:deadpool,title:deadpool_and_wolverine,2
-char:deadpool,title:avengers_doomsday,2
-char:wolverine,title:x_men,2
-char:wolverine,title:x2,2
-char:wolverine,title:x_men_last_stand,2
-char:wolverine,title:x_men_origins_wolverine,2
-char:wolverine,title:x_men_first_class,0
-char:wolverine,title:the_wolverine,2
-char:wolverine,title:x_men_days_of_future_past,2
-char:wolverine,title:x_men_apocalypse,0
-char:wolverine,title:logan,2
-char:wolverine,title:deadpool_and_wolverine,2
-char:wolverine,title:avengers_doomsday,2
-char:peter_parker_raimi,title:spider_man_2002,2
-char:peter_parker_raimi,title:spider_man_2,2
-char:peter_parker_raimi,title:spider_man_3,2
-char:peter_parker_raimi,title:spider_man_no_way_home,1
-char:peter_parker_raimi,title:avengers_doomsday,2
+Victor Von Doom / Doctor Doom,The Fantastic Four: First Steps,0
+Victor Von Doom / Doctor Doom,Avengers: Endgame Encore,0
+Victor Von Doom / Doctor Doom,VisionQuest,0
+Victor Von Doom / Doctor Doom,Avengers: Doomsday,2
+Steve Rogers,Captain America: The First Avenger,2
+Steve Rogers,The Avengers,2
+Steve Rogers,Thor: The Dark World,0
+Steve Rogers,Captain America: The Winter Soldier,2
+Steve Rogers,Ant-Man,0
+Steve Rogers,Avengers: Age of Ultron,2
+Steve Rogers,Captain America: Civil War,2
+Steve Rogers,Spider-Man: Homecoming,0
+Steve Rogers,Avengers: Infinity War,1
+Steve Rogers,Avengers: Endgame,2
+Steve Rogers,Captain Marvel,0
+Steve Rogers,Avengers: Endgame Encore,2
+Steve Rogers,Avengers: Doomsday,2
+Thor,Thor (2011),2
+Thor,The Avengers,2
+Thor,Thor: The Dark World,2
+Thor,Avengers: Age of Ultron,2
+Thor,Doctor Strange,0
+Thor,Thor: Ragnarok,2
+Thor,Avengers: Infinity War,2
+Thor,Avengers: Endgame,2
+Thor,Thor: Love and Thunder,2
+Thor,Avengers: Endgame Encore,2
+Thor,Avengers: Doomsday,2
+Love,Thor: Love and Thunder,1
+Love,Avengers: Doomsday,2
+Sam Wilson / Captain America,Captain America: The Winter Soldier,1
+Sam Wilson / Captain America,Ant-Man,1
+Sam Wilson / Captain America,Avengers: Age of Ultron,0
+Sam Wilson / Captain America,Captain America: Civil War,1
+Sam Wilson / Captain America,Avengers: Infinity War,1
+Sam Wilson / Captain America,Avengers: Endgame,1
+Sam Wilson / Captain America,The Falcon and the Winter Soldier,2
+Sam Wilson / Captain America,Captain America: Brave New World,2
+Sam Wilson / Captain America,Avengers: Endgame Encore,1
+Sam Wilson / Captain America,Avengers: Doomsday,2
+Scott Lang / Ant-Man,Ant-Man,2
+Scott Lang / Ant-Man,Captain America: Civil War,1
+Scott Lang / Ant-Man,Ant-Man and the Wasp,2
+Scott Lang / Ant-Man,Avengers: Endgame,2
+Scott Lang / Ant-Man,Ant-Man and the Wasp: Quantumania,2
+Scott Lang / Ant-Man,Avengers: Endgame Encore,2
+Scott Lang / Ant-Man,Avengers: Doomsday,2
+Cassie Lang,Ant-Man,1
+Cassie Lang,Ant-Man and the Wasp,1
+Cassie Lang,Avengers: Endgame,0
+Cassie Lang,Ant-Man and the Wasp: Quantumania,2
+Cassie Lang,Avengers: Endgame Encore,0
+Cassie Lang,Avengers: Doomsday,2
+Joaquin Torres / Falcon,The Falcon and the Winter Soldier,1
+Joaquin Torres / Falcon,Captain America: Brave New World,1
+Joaquin Torres / Falcon,Avengers: Doomsday,2
+Kate Bishop / Hawkeye,Hawkeye,2
+Kate Bishop / Hawkeye,Avengers: Doomsday,2
+Peggy Carter,Captain America: The First Avenger,2
+Peggy Carter,Marvel One-Shot: Agent Carter,2
+Peggy Carter,Agents of S.H.I.E.L.D. Season 2,0
+Peggy Carter,Captain America: The Winter Soldier,0
+Peggy Carter,Agent Carter Season 1,2
+Peggy Carter,Ant-Man,0
+Peggy Carter,Avengers: Age of Ultron,0
+Peggy Carter,Agent Carter Season 2,2
+Peggy Carter,Avengers: Endgame,1
+Peggy Carter,Doctor Strange in the Multiverse of Madness,1
+Peggy Carter,Avengers: Endgame Encore,1
+Peggy Carter,Avengers: Doomsday,2
+Steve and Peggy's son,Avengers: Doomsday,2
+Shang-Chi,Shang-Chi and the Legend of the Ten Rings,2
+Shang-Chi,Avengers: Doomsday,2
+Reed Richards / Mister Fantastic,Doctor Strange in the Multiverse of Madness,1
+Reed Richards / Mister Fantastic,The Fantastic Four: First Steps,2
+Reed Richards / Mister Fantastic,Avengers: Doomsday,2
+Sue Storm / Invisible Woman,The Fantastic Four: First Steps,2
+Sue Storm / Invisible Woman,Avengers: Doomsday,2
+Johnny Storm / Human Torch,Deadpool & Wolverine,1
+Johnny Storm / Human Torch,The Fantastic Four: First Steps,2
+Johnny Storm / Human Torch,Avengers: Doomsday,2
+Ben Grimm / The Thing,The Fantastic Four: First Steps,2
+Ben Grimm / The Thing,Avengers: Doomsday,2
+Charles Xavier / Professor X,X-Men,2
+Charles Xavier / Professor X,X2: X-Men United,1
+Charles Xavier / Professor X,X-Men: The Last Stand,1
+Charles Xavier / Professor X,X-Men Origins: Wolverine,0
+Charles Xavier / Professor X,X-Men: First Class,2
+Charles Xavier / Professor X,The Wolverine,0
+Charles Xavier / Professor X,X-Men: Days of Future Past,2
+Charles Xavier / Professor X,X-Men: Apocalypse,2
+Charles Xavier / Professor X,Logan,2
+Charles Xavier / Professor X,Deadpool 2,0
+Charles Xavier / Professor X,Dark Phoenix,2
+Charles Xavier / Professor X,Doctor Strange in the Multiverse of Madness,1
+Charles Xavier / Professor X,Avengers: Doomsday,2
+Erik Lehnsherr / Magneto,X-Men,2
+Erik Lehnsherr / Magneto,X2: X-Men United,2
+Erik Lehnsherr / Magneto,X-Men: The Last Stand,2
+Erik Lehnsherr / Magneto,X-Men: First Class,2
+Erik Lehnsherr / Magneto,The Wolverine,0
+Erik Lehnsherr / Magneto,X-Men: Days of Future Past,2
+Erik Lehnsherr / Magneto,X-Men: Apocalypse,2
+Erik Lehnsherr / Magneto,Dark Phoenix,1
+Erik Lehnsherr / Magneto,Avengers: Doomsday,2
+Scott Summers / Cyclops,X-Men,1
+Scott Summers / Cyclops,X2: X-Men United,1
+Scott Summers / Cyclops,X-Men: The Last Stand,1
+Scott Summers / Cyclops,X-Men Origins: Wolverine,0
+Scott Summers / Cyclops,X-Men: Days of Future Past,0
+Scott Summers / Cyclops,X-Men: Apocalypse,2
+Scott Summers / Cyclops,Deadpool 2,0
+Scott Summers / Cyclops,Dark Phoenix,1
+Scott Summers / Cyclops,Avengers: Doomsday,2
+Hank McCoy / Beast,X2: X-Men United,0
+Hank McCoy / Beast,X-Men: The Last Stand,1
+Hank McCoy / Beast,X-Men: First Class,2
+Hank McCoy / Beast,X-Men: Days of Future Past,1
+Hank McCoy / Beast,X-Men: Apocalypse,1
+Hank McCoy / Beast,Deadpool 2,0
+Hank McCoy / Beast,Dark Phoenix,1
+Hank McCoy / Beast,The Marvels,0
+Hank McCoy / Beast,Avengers: Doomsday,2
+Kurt Wagner / Nightcrawler,X2: X-Men United,2
+Kurt Wagner / Nightcrawler,X-Men: Apocalypse,1
+Kurt Wagner / Nightcrawler,Deadpool 2,0
+Kurt Wagner / Nightcrawler,Dark Phoenix,1
+Kurt Wagner / Nightcrawler,Avengers: Doomsday,2
+Raven Darkholme / Mystique,X-Men,1
+Raven Darkholme / Mystique,X2: X-Men United,1
+Raven Darkholme / Mystique,X-Men: The Last Stand,1
+Raven Darkholme / Mystique,X-Men: First Class,2
+Raven Darkholme / Mystique,X-Men: Days of Future Past,2
+Raven Darkholme / Mystique,X-Men: Apocalypse,2
+Raven Darkholme / Mystique,Dark Phoenix,1
+Raven Darkholme / Mystique,Avengers: Doomsday,2
+Remy LeBeau / Gambit,X-Men Origins: Wolverine,1
+Remy LeBeau / Gambit,Deadpool & Wolverine,1
+Remy LeBeau / Gambit,Avengers: Doomsday,2
+Yelena Belova,Black Widow,2
+Yelena Belova,Hawkeye,1
+Yelena Belova,Thunderbolts*,2
+Yelena Belova,Spider-Man: Brand New Day,1
+Yelena Belova,Spider-Man: [Brand New] Brand New Day,1
+Yelena Belova,Avengers: Doomsday,2
+Bucky Barnes / The Winter Soldier,Captain America: The First Avenger,1
+Bucky Barnes / The Winter Soldier,Captain America: The Winter Soldier,2
+Bucky Barnes / The Winter Soldier,Ant-Man,0
+Bucky Barnes / The Winter Soldier,Captain America: Civil War,2
+Bucky Barnes / The Winter Soldier,Avengers: Infinity War,1
+Bucky Barnes / The Winter Soldier,Black Panther,0
+Bucky Barnes / The Winter Soldier,Avengers: Endgame,0
+Bucky Barnes / The Winter Soldier,The Falcon and the Winter Soldier,2
+Bucky Barnes / The Winter Soldier,Captain America: Brave New World,0
+Bucky Barnes / The Winter Soldier,Thunderbolts*,1
+Bucky Barnes / The Winter Soldier,Avengers: Endgame Encore,0
+Bucky Barnes / The Winter Soldier,Avengers: Doomsday,2
+John Walker / U.S. Agent,The Falcon and the Winter Soldier,2
+John Walker / U.S. Agent,Thunderbolts*,1
+John Walker / U.S. Agent,Avengers: Doomsday,2
+Alexei Shostakov / Red Guardian,Black Widow,1
+Alexei Shostakov / Red Guardian,Thunderbolts*,2
+Alexei Shostakov / Red Guardian,Avengers: Doomsday,2
+Ava Starr / Ghost,Ant-Man and the Wasp,2
+Ava Starr / Ghost,Thunderbolts*,1
+Ava Starr / Ghost,Avengers: Doomsday,2
+Bob Reynolds / Sentry,Thunderbolts*,2
+Bob Reynolds / Sentry,Avengers: Doomsday,2
+Shuri / Black Panther,Avengers: Infinity War,1
+Shuri / Black Panther,Black Panther,2
+Shuri / Black Panther,Avengers: Endgame,0
+Shuri / Black Panther,Black Panther: Wakanda Forever,2
+Shuri / Black Panther,Avengers: Endgame Encore,0
+Shuri / Black Panther,Avengers: Doomsday,2
+M'Baku,Avengers: Infinity War,1
+M'Baku,Black Panther,1
+M'Baku,Avengers: Endgame,0
+M'Baku,Black Panther: Wakanda Forever,1
+M'Baku,Avengers: Endgame Encore,0
+M'Baku,Avengers: Doomsday,2
+Namor,Black Panther: Wakanda Forever,2
+Namor,Avengers: Doomsday,2
+Namora,Black Panther: Wakanda Forever,1
+Namora,Avengers: Doomsday,2
+Attuma,Black Panther: Wakanda Forever,1
+Attuma,Avengers: Doomsday,2
+Loki,Thor (2011),2
+Loki,The Avengers,2
+Loki,Thor: The Dark World,2
+Loki,Thor: Ragnarok,2
+Loki,Avengers: Infinity War,1
+Loki,Avengers: Endgame,0
+Loki,Loki Season 1,2
+Loki,Ant-Man and the Wasp: Quantumania,0
+Loki,Loki Season 2,2
+Loki,Avengers: Endgame Encore,1
+Loki,Avengers: Doomsday,2
+Mobius,Loki Season 1,2
+Mobius,Ant-Man and the Wasp: Quantumania,0
+Mobius,Loki Season 2,2
+Mobius,Avengers: Endgame Encore,0
+Mobius,Avengers: Doomsday,2
+Ouroboros (O.B.),Loki Season 2,1
+Ouroboros (O.B.),Avengers: Endgame Encore,0
+Ouroboros (O.B.),Avengers: Doomsday,2
+Casey,Loki Season 1,1
+Casey,Loki Season 2,1
+Casey,Avengers: Endgame Encore,0
+Casey,Avengers: Doomsday,2
+Miss Minutes,Loki Season 1,1
+Miss Minutes,Loki Season 2,1
+Miss Minutes,Avengers: Endgame Encore,0
+Miss Minutes,Avengers: Doomsday,2
+Bruce Banner / Hulk,The Incredible Hulk,2
+Bruce Banner / Hulk,The Avengers,2
+Bruce Banner / Hulk,Avengers: Age of Ultron,2
+Bruce Banner / Hulk,Thor: Ragnarok,2
+Bruce Banner / Hulk,Avengers: Infinity War,1
+Bruce Banner / Hulk,Avengers: Endgame,2
+Bruce Banner / Hulk,Captain Marvel,0
+Bruce Banner / Hulk,Shang-Chi and the Legend of the Ten Rings,0
+Bruce Banner / Hulk,She-Hulk: Attorney at Law,1
+Bruce Banner / Hulk,Avengers: Endgame Encore,2
+Bruce Banner / Hulk,Spider-Man: Brand New Day,1
+Bruce Banner / Hulk,Spider-Man: [Brand New] Brand New Day,1
+Bruce Banner / Hulk,Avengers: Doomsday,2
+Wanda Maximoff / Scarlet Witch,Captain America: The Winter Soldier,0
+Wanda Maximoff / Scarlet Witch,Avengers: Age of Ultron,2
+Wanda Maximoff / Scarlet Witch,Captain America: Civil War,1
+Wanda Maximoff / Scarlet Witch,Avengers: Infinity War,1
+Wanda Maximoff / Scarlet Witch,Avengers: Endgame,1
+Wanda Maximoff / Scarlet Witch,WandaVision,2
+Wanda Maximoff / Scarlet Witch,Doctor Strange in the Multiverse of Madness,2
+Wanda Maximoff / Scarlet Witch,Avengers: Endgame Encore,1
+Wanda Maximoff / Scarlet Witch,VisionQuest,0
+Wanda Maximoff / Scarlet Witch,Avengers: Doomsday,2
+Stephen Strange / Doctor Strange,Doctor Strange,2
+Stephen Strange / Doctor Strange,Thor: Ragnarok,1
+Stephen Strange / Doctor Strange,Avengers: Infinity War,2
+Stephen Strange / Doctor Strange,Avengers: Endgame,1
+Stephen Strange / Doctor Strange,Spider-Man: No Way Home,1
+Stephen Strange / Doctor Strange,Doctor Strange in the Multiverse of Madness,2
+Stephen Strange / Doctor Strange,Avengers: Endgame Encore,1
+Stephen Strange / Doctor Strange,Spider-Man: [Brand New] Brand New Day,0
+Stephen Strange / Doctor Strange,Avengers: Doomsday,2
+Wong,Doctor Strange,1
+Wong,Avengers: Infinity War,1
+Wong,Avengers: Endgame,0
+Wong,Shang-Chi and the Legend of the Ten Rings,0
+Wong,Spider-Man: No Way Home,1
+Wong,Doctor Strange in the Multiverse of Madness,1
+Wong,She-Hulk: Attorney at Law,1
+Wong,Avengers: Endgame Encore,0
+Wong,Spider-Man: [Brand New] Brand New Day,0
+Wong,Avengers: Doomsday,2
+Carol Danvers / Captain Marvel,Avengers: Endgame,1
+Carol Danvers / Captain Marvel,Captain Marvel,2
+Carol Danvers / Captain Marvel,Shang-Chi and the Legend of the Ten Rings,0
+Carol Danvers / Captain Marvel,Ms. Marvel,0
+Carol Danvers / Captain Marvel,The Marvels,2
+Carol Danvers / Captain Marvel,Avengers: Endgame Encore,1
+Carol Danvers / Captain Marvel,Avengers: Doomsday,2
+Peter Parker / Spider-Man,Captain America: Civil War,1
+Peter Parker / Spider-Man,Spider-Man: Homecoming,2
+Peter Parker / Spider-Man,Avengers: Infinity War,1
+Peter Parker / Spider-Man,Avengers: Endgame,1
+Peter Parker / Spider-Man,Spider-Man: Far From Home,2
+Peter Parker / Spider-Man,Spider-Man: No Way Home,2
+Peter Parker / Spider-Man,Avengers: Endgame Encore,1
+Peter Parker / Spider-Man,Spider-Man: Brand New Day,2
+Peter Parker / Spider-Man,Spider-Man: [Brand New] Brand New Day,2
+Peter Parker / Spider-Man,Avengers: Doomsday,2
+Wade Wilson / Deadpool,X-Men Origins: Wolverine,1
+Wade Wilson / Deadpool,Deadpool,2
+Wade Wilson / Deadpool,Deadpool 2,2
+Wade Wilson / Deadpool,Deadpool & Wolverine,2
+Wade Wilson / Deadpool,Avengers: Doomsday,2
+Logan / Wolverine,X-Men,2
+Logan / Wolverine,X2: X-Men United,2
+Logan / Wolverine,X-Men: The Last Stand,2
+Logan / Wolverine,X-Men Origins: Wolverine,2
+Logan / Wolverine,X-Men: First Class,0
+Logan / Wolverine,The Wolverine,2
+Logan / Wolverine,X-Men: Days of Future Past,2
+Logan / Wolverine,X-Men: Apocalypse,0
+Logan / Wolverine,Logan,2
+Logan / Wolverine,Deadpool & Wolverine,2
+Logan / Wolverine,Avengers: Doomsday,2
+Peter Parker / Spider-Man (Raimi),Spider-Man,2
+Peter Parker / Spider-Man (Raimi),Spider-Man 2,2
+Peter Parker / Spider-Man (Raimi),Spider-Man 3,2
+Peter Parker / Spider-Man (Raimi),Spider-Man: No Way Home,1
+Peter Parker / Spider-Man (Raimi),Avengers: Doomsday,2
