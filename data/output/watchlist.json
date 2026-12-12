@@ -1,0 +1,2620 @@
+{
+  "target": 0.8,
+  "characters": [
+    {
+      "id": "alexei_shostakov",
+      "name": "Alexei Shostakov / Red Guardian",
+      "group": "Thunderbolts",
+      "status": "confirmed",
+      "start_with": "thunderbolts",
+      "appears_in": [
+        {
+          "title_id": "black_widow",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "thunderbolts",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "attuma",
+      "name": "Attuma",
+      "group": "Wakanda & Talokan",
+      "status": "confirmed",
+      "start_with": "black_panther_wakanda_forever",
+      "appears_in": [
+        {
+          "title_id": "black_panther_wakanda_forever",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "ava_starr",
+      "name": "Ava Starr / Ghost",
+      "group": "Thunderbolts",
+      "status": "confirmed",
+      "start_with": "ant_man_and_the_wasp",
+      "appears_in": [
+        {
+          "title_id": "ant_man_and_the_wasp",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thunderbolts",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "ben_grimm",
+      "name": "Ben Grimm / The Thing",
+      "group": "Fantastic Four",
+      "status": "confirmed",
+      "start_with": "fantastic_four_first_steps",
+      "appears_in": [
+        {
+          "title_id": "fantastic_four_first_steps",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "bob_reynolds",
+      "name": "Bob Reynolds / Sentry",
+      "group": "Thunderbolts",
+      "status": "confirmed",
+      "start_with": "thunderbolts",
+      "appears_in": [
+        {
+          "title_id": "thunderbolts",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "bruce_banner",
+      "name": "Bruce Banner / Hulk",
+      "group": "Avengers",
+      "status": "teased",
+      "start_with": "thor_ragnarok",
+      "appears_in": [
+        {
+          "title_id": "incredible_hulk",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "avengers",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_age_of_ultron",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_ragnarok",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_marvel",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "shang_chi",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "she_hulk",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day_rerelease",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "bucky_barnes",
+      "name": "Bucky Barnes / The Winter Soldier",
+      "group": "Thunderbolts",
+      "status": "confirmed",
+      "start_with": "captain_america_winter_soldier",
+      "appears_in": [
+        {
+          "title_id": "captain_america_first_avenger",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_winter_soldier",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_civil_war",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "black_panther",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "falcon_and_winter_soldier",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_brave_new_world",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "thunderbolts",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "carol_danvers",
+      "name": "Carol Danvers / Captain Marvel",
+      "group": "Avengers",
+      "status": "teased",
+      "start_with": "the_marvels",
+      "appears_in": [
+        {
+          "title_id": "avengers_endgame",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_marvel",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "shang_chi",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "ms_marvel",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "the_marvels",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "casey",
+      "name": "Casey",
+      "group": "TVA",
+      "status": "teased",
+      "start_with": "loki_s1",
+      "appears_in": [
+        {
+          "title_id": "loki_s1",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "loki_s2",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "cassie_lang",
+      "name": "Cassie Lang",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "ant_man_quantumania",
+      "appears_in": [
+        {
+          "title_id": "ant_man",
+          "level": 1,
+          "version": "recast"
+        },
+        {
+          "title_id": "ant_man_and_the_wasp",
+          "level": 1,
+          "version": "recast"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 0,
+          "version": "recast"
+        },
+        {
+          "title_id": "ant_man_quantumania",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "recast"
+        }
+      ]
+    },
+    {
+      "id": "charles_xavier",
+      "name": "Charles Xavier / Professor X",
+      "group": "X-Men",
+      "status": "confirmed",
+      "start_with": "x_men",
+      "appears_in": [
+        {
+          "title_id": "x_men",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x2",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_last_stand",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_origins_wolverine",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_first_class",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "the_wolverine",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_apocalypse",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "logan",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "deadpool_2",
+          "level": 0,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_dark_phoenix",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "doctor_strange_multiverse_of_madness",
+          "level": 1,
+          "version": "variant"
+        }
+      ]
+    },
+    {
+      "id": "erik_lehnsherr",
+      "name": "Erik Lehnsherr / Magneto",
+      "group": "X-Men",
+      "status": "confirmed",
+      "start_with": "x_men",
+      "appears_in": [
+        {
+          "title_id": "x_men",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_last_stand",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_first_class",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "the_wolverine",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_apocalypse",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_dark_phoenix",
+          "level": 1,
+          "version": "recast"
+        }
+      ]
+    },
+    {
+      "id": "hank_mccoy",
+      "name": "Hank McCoy / Beast",
+      "group": "X-Men",
+      "status": "confirmed",
+      "start_with": "x_men_last_stand",
+      "appears_in": [
+        {
+          "title_id": "x2",
+          "level": 0,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_last_stand",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_first_class",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 1,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_apocalypse",
+          "level": 1,
+          "version": "recast"
+        },
+        {
+          "title_id": "deadpool_2",
+          "level": 0,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_dark_phoenix",
+          "level": 1,
+          "version": "recast"
+        },
+        {
+          "title_id": "the_marvels",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "joaquin_torres",
+      "name": "Joaquin Torres / Falcon",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "captain_america_brave_new_world",
+      "appears_in": [
+        {
+          "title_id": "falcon_and_winter_soldier",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_brave_new_world",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "john_walker",
+      "name": "John Walker / U.S. Agent",
+      "group": "Thunderbolts",
+      "status": "confirmed",
+      "start_with": "falcon_and_winter_soldier",
+      "appears_in": [
+        {
+          "title_id": "falcon_and_winter_soldier",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thunderbolts",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "johnny_storm",
+      "name": "Johnny Storm / Human Torch",
+      "group": "Fantastic Four",
+      "status": "confirmed",
+      "start_with": "fantastic_four_first_steps",
+      "appears_in": [
+        {
+          "title_id": "deadpool_and_wolverine",
+          "level": 1,
+          "version": "variant"
+        },
+        {
+          "title_id": "fantastic_four_first_steps",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "kate_bishop",
+      "name": "Kate Bishop / Hawkeye",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "hawkeye",
+      "appears_in": [
+        {
+          "title_id": "hawkeye",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "kurt_wagner",
+      "name": "Kurt Wagner / Nightcrawler",
+      "group": "X-Men",
+      "status": "confirmed",
+      "start_with": "x2",
+      "appears_in": [
+        {
+          "title_id": "x2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_apocalypse",
+          "level": 1,
+          "version": "recast"
+        },
+        {
+          "title_id": "deadpool_2",
+          "level": 0,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_dark_phoenix",
+          "level": 1,
+          "version": "recast"
+        }
+      ]
+    },
+    {
+      "id": "wolverine",
+      "name": "Logan / Wolverine",
+      "group": "X-Men",
+      "status": "rumor",
+      "start_with": "x_men",
+      "appears_in": [
+        {
+          "title_id": "x_men",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_last_stand",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_origins_wolverine",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_first_class",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "the_wolverine",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_apocalypse",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "logan",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "deadpool_and_wolverine",
+          "level": 2,
+          "version": "variant"
+        }
+      ]
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "group": "TVA",
+      "status": "confirmed",
+      "start_with": "thor_dark_world",
+      "appears_in": [
+        {
+          "title_id": "thor",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_dark_world",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_ragnarok",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "loki_s1",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man_quantumania",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "loki_s2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "name": "Love",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "thor_love_and_thunder",
+      "appears_in": [
+        {
+          "title_id": "thor_love_and_thunder",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "mbaku",
+      "name": "M'Baku",
+      "group": "Wakanda & Talokan",
+      "status": "confirmed",
+      "start_with": "black_panther",
+      "appears_in": [
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "black_panther",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "black_panther_wakanda_forever",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "miss_minutes",
+      "name": "Miss Minutes",
+      "group": "TVA",
+      "status": "teased",
+      "start_with": "loki_s1",
+      "appears_in": [
+        {
+          "title_id": "loki_s1",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "loki_s2",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "mobius",
+      "name": "Mobius",
+      "group": "TVA",
+      "status": "confirmed",
+      "start_with": "loki_s1",
+      "appears_in": [
+        {
+          "title_id": "loki_s1",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man_quantumania",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "loki_s2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "namor",
+      "name": "Namor",
+      "group": "Wakanda & Talokan",
+      "status": "confirmed",
+      "start_with": "black_panther_wakanda_forever",
+      "appears_in": [
+        {
+          "title_id": "black_panther_wakanda_forever",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "namora",
+      "name": "Namora",
+      "group": "Wakanda & Talokan",
+      "status": "confirmed",
+      "start_with": "black_panther_wakanda_forever",
+      "appears_in": [
+        {
+          "title_id": "black_panther_wakanda_forever",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "ouroboros",
+      "name": "Ouroboros (O.B.)",
+      "group": "TVA",
+      "status": "teased",
+      "start_with": "loki_s2",
+      "appears_in": [
+        {
+          "title_id": "loki_s2",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "peggy_carter",
+      "name": "Peggy Carter",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "one_shot_agent_carter",
+      "appears_in": [
+        {
+          "title_id": "captain_america_first_avenger",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "one_shot_agent_carter",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "agents_of_shield_s2",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_winter_soldier",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "agent_carter_s1",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_age_of_ultron",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "agent_carter_s2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "doctor_strange_multiverse_of_madness",
+          "level": 1,
+          "version": "variant"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "peter_parker",
+      "name": "Peter Parker / Spider-Man",
+      "group": "Spider-Man",
+      "status": "teased",
+      "start_with": "spider_man_far_from_home",
+      "appears_in": [
+        {
+          "title_id": "captain_america_civil_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_homecoming",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_far_from_home",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_no_way_home",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day_rerelease",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "peter_parker_raimi",
+      "name": "Peter Parker / Spider-Man (Raimi)",
+      "group": "Spider-Man",
+      "status": "rumor",
+      "start_with": "spider_man_2002",
+      "appears_in": [
+        {
+          "title_id": "spider_man_2002",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_3",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_no_way_home",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "mystique",
+      "name": "Raven Darkholme / Mystique",
+      "group": "X-Men",
+      "status": "confirmed",
+      "start_with": "x_men",
+      "appears_in": [
+        {
+          "title_id": "x_men",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x2",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_last_stand",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_first_class",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_first_class",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_apocalypse",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_dark_phoenix",
+          "level": 1,
+          "version": "recast"
+        }
+      ]
+    },
+    {
+      "id": "reed_richards",
+      "name": "Reed Richards / Mister Fantastic",
+      "group": "Fantastic Four",
+      "status": "confirmed",
+      "start_with": "fantastic_four_first_steps",
+      "appears_in": [
+        {
+          "title_id": "doctor_strange_multiverse_of_madness",
+          "level": 1,
+          "version": "variant"
+        },
+        {
+          "title_id": "fantastic_four_first_steps",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "gambit",
+      "name": "Remy LeBeau / Gambit",
+      "group": "X-Men",
+      "status": "confirmed",
+      "start_with": "deadpool_and_wolverine",
+      "appears_in": [
+        {
+          "title_id": "x_men_origins_wolverine",
+          "level": 1,
+          "version": "recast"
+        },
+        {
+          "title_id": "deadpool_and_wolverine",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "sam_wilson",
+      "name": "Sam Wilson / Captain America",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "captain_america_brave_new_world",
+      "appears_in": [
+        {
+          "title_id": "captain_america_winter_soldier",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_age_of_ultron",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_civil_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "falcon_and_winter_soldier",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_brave_new_world",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "scott_lang",
+      "name": "Scott Lang / Ant-Man",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "ant_man",
+      "appears_in": [
+        {
+          "title_id": "ant_man",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_civil_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man_and_the_wasp",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man_quantumania",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "scott_summers",
+      "name": "Scott Summers / Cyclops",
+      "group": "X-Men",
+      "status": "confirmed",
+      "start_with": "x_men",
+      "appears_in": [
+        {
+          "title_id": "x_men",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x2",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_last_stand",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_origins_wolverine",
+          "level": 0,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_days_of_future_past",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "x_men_apocalypse",
+          "level": 2,
+          "version": "recast"
+        },
+        {
+          "title_id": "deadpool_2",
+          "level": 0,
+          "version": "recast"
+        },
+        {
+          "title_id": "x_men_dark_phoenix",
+          "level": 1,
+          "version": "recast"
+        }
+      ]
+    },
+    {
+      "id": "shang_chi",
+      "name": "Shang-Chi",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "shang_chi",
+      "appears_in": [
+        {
+          "title_id": "shang_chi",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "shuri",
+      "name": "Shuri / Black Panther",
+      "group": "Wakanda & Talokan",
+      "status": "confirmed",
+      "start_with": "black_panther",
+      "appears_in": [
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "black_panther",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "black_panther_wakanda_forever",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "stephen_strange",
+      "name": "Stephen Strange / Doctor Strange",
+      "group": "Mystic Arts",
+      "status": "teased",
+      "start_with": "doctor_strange",
+      "appears_in": [
+        {
+          "title_id": "doctor_strange",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_ragnarok",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_no_way_home",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "doctor_strange_multiverse_of_madness",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day_rerelease",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "steve_rogers",
+      "name": "Steve Rogers",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "captain_america_first_avenger",
+      "appears_in": [
+        {
+          "title_id": "captain_america_first_avenger",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_dark_world",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_winter_soldier",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "ant_man",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_age_of_ultron",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_civil_war",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_homecoming",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_marvel",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "steve_rogers_son",
+      "name": "Steve and Peggy's son",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": null,
+      "appears_in": []
+    },
+    {
+      "id": "sue_storm",
+      "name": "Sue Storm / Invisible Woman",
+      "group": "Fantastic Four",
+      "status": "confirmed",
+      "start_with": "fantastic_four_first_steps",
+      "appears_in": [
+        {
+          "title_id": "fantastic_four_first_steps",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "group": "Avengers",
+      "status": "confirmed",
+      "start_with": "thor_dark_world",
+      "appears_in": [
+        {
+          "title_id": "thor",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_dark_world",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_age_of_ultron",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "doctor_strange",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_ragnarok",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "thor_love_and_thunder",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "doctor_doom",
+      "name": "Victor Von Doom / Doctor Doom",
+      "group": "Villain",
+      "status": "confirmed",
+      "start_with": "fantastic_four_first_steps",
+      "appears_in": [
+        {
+          "title_id": "fantastic_four_first_steps",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "visionquest",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "deadpool",
+      "name": "Wade Wilson / Deadpool",
+      "group": "X-Men",
+      "status": "rumor",
+      "start_with": "deadpool",
+      "appears_in": [
+        {
+          "title_id": "x_men_origins_wolverine",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "deadpool",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "deadpool_2",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "deadpool_and_wolverine",
+          "level": 2,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "wanda_maximoff",
+      "name": "Wanda Maximoff / Scarlet Witch",
+      "group": "Avengers",
+      "status": "teased",
+      "start_with": "doctor_strange_multiverse_of_madness",
+      "appears_in": [
+        {
+          "title_id": "captain_america_winter_soldier",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_age_of_ultron",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "captain_america_civil_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "wandavision",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "doctor_strange_multiverse_of_madness",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "visionquest",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "wong",
+      "name": "Wong",
+      "group": "Mystic Arts",
+      "status": "teased",
+      "start_with": "doctor_strange",
+      "appears_in": [
+        {
+          "title_id": "doctor_strange",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_infinity_war",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "shang_chi",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_no_way_home",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "doctor_strange_multiverse_of_madness",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "she_hulk",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "avengers_endgame_encore",
+          "level": 0,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day_rerelease",
+          "level": 0,
+          "version": "same"
+        }
+      ]
+    },
+    {
+      "id": "yelena_belova",
+      "name": "Yelena Belova",
+      "group": "Thunderbolts",
+      "status": "confirmed",
+      "start_with": "thunderbolts",
+      "appears_in": [
+        {
+          "title_id": "black_widow",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "hawkeye",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "thunderbolts",
+          "level": 2,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day",
+          "level": 1,
+          "version": "same"
+        },
+        {
+          "title_id": "spider_man_brand_new_day_rerelease",
+          "level": 1,
+          "version": "same"
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "id": "x_men",
+      "title": "X-Men",
+      "type": "film",
+      "year": 2000,
+      "runtime_min": 104,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_2002",
+      "title": "Spider-Man",
+      "type": "film",
+      "year": 2002,
+      "runtime_min": 121,
+      "watchable": true
+    },
+    {
+      "id": "x2",
+      "title": "X2: X-Men United",
+      "type": "film",
+      "year": 2003,
+      "runtime_min": 134,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_2",
+      "title": "Spider-Man 2",
+      "type": "film",
+      "year": 2004,
+      "runtime_min": 127,
+      "watchable": true
+    },
+    {
+      "id": "x_men_last_stand",
+      "title": "X-Men: The Last Stand",
+      "type": "film",
+      "year": 2006,
+      "runtime_min": 104,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_3",
+      "title": "Spider-Man 3",
+      "type": "film",
+      "year": 2007,
+      "runtime_min": 139,
+      "watchable": true
+    },
+    {
+      "id": "incredible_hulk",
+      "title": "The Incredible Hulk",
+      "type": "film",
+      "year": 2008,
+      "runtime_min": 112,
+      "watchable": true
+    },
+    {
+      "id": "iron_man",
+      "title": "Iron Man",
+      "type": "film",
+      "year": 2008,
+      "runtime_min": 126,
+      "watchable": true
+    },
+    {
+      "id": "x_men_origins_wolverine",
+      "title": "X-Men Origins: Wolverine",
+      "type": "film",
+      "year": 2009,
+      "runtime_min": 107,
+      "watchable": true
+    },
+    {
+      "id": "iron_man_2",
+      "title": "Iron Man 2",
+      "type": "film",
+      "year": 2010,
+      "runtime_min": 124,
+      "watchable": true
+    },
+    {
+      "id": "thor",
+      "title": "Thor",
+      "type": "film",
+      "year": 2011,
+      "runtime_min": 115,
+      "watchable": true
+    },
+    {
+      "id": "captain_america_first_avenger",
+      "title": "Captain America: The First Avenger",
+      "type": "film",
+      "year": 2011,
+      "runtime_min": 124,
+      "watchable": true
+    },
+    {
+      "id": "x_men_first_class",
+      "title": "X-Men: First Class",
+      "type": "film",
+      "year": 2011,
+      "runtime_min": 132,
+      "watchable": true
+    },
+    {
+      "id": "one_shot_consultant",
+      "title": "Marvel One-Shot: The Consultant",
+      "type": "short",
+      "year": 2011,
+      "runtime_min": 4,
+      "watchable": true
+    },
+    {
+      "id": "one_shot_thors_hammer",
+      "title": "Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer",
+      "type": "short",
+      "year": 2011,
+      "runtime_min": 4,
+      "watchable": true
+    },
+    {
+      "id": "avengers",
+      "title": "The Avengers",
+      "type": "film",
+      "year": 2012,
+      "runtime_min": 143,
+      "watchable": true
+    },
+    {
+      "id": "one_shot_item_47",
+      "title": "Marvel One-Shot: Item 47",
+      "type": "short",
+      "year": 2012,
+      "runtime_min": 12,
+      "watchable": true
+    },
+    {
+      "id": "thor_dark_world",
+      "title": "Thor: The Dark World",
+      "type": "film",
+      "year": 2013,
+      "runtime_min": 112,
+      "watchable": true
+    },
+    {
+      "id": "the_wolverine",
+      "title": "The Wolverine",
+      "type": "film",
+      "year": 2013,
+      "runtime_min": 126,
+      "watchable": true
+    },
+    {
+      "id": "iron_man_3",
+      "title": "Iron Man 3",
+      "type": "film",
+      "year": 2013,
+      "runtime_min": 130,
+      "watchable": true
+    },
+    {
+      "id": "one_shot_agent_carter",
+      "title": "Marvel One-Shot: Agent Carter",
+      "type": "short",
+      "year": 2013,
+      "runtime_min": 15,
+      "watchable": true
+    },
+    {
+      "id": "captain_america_winter_soldier",
+      "title": "Captain America: The Winter Soldier",
+      "type": "film",
+      "year": 2014,
+      "runtime_min": 136,
+      "watchable": true
+    },
+    {
+      "id": "x_men_days_of_future_past",
+      "title": "X-Men: Days of Future Past",
+      "type": "film",
+      "year": 2014,
+      "runtime_min": 132,
+      "watchable": true
+    },
+    {
+      "id": "agents_of_shield_s2",
+      "title": "Agents of S.H.I.E.L.D. Season 2",
+      "type": "series_season",
+      "year": 2014,
+      "runtime_min": 946,
+      "watchable": true
+    },
+    {
+      "id": "one_shot_all_hail_the_king",
+      "title": "Marvel One-Shot: All Hail the King",
+      "type": "short",
+      "year": 2014,
+      "runtime_min": 14,
+      "watchable": true
+    },
+    {
+      "id": "guardians_of_the_galaxy",
+      "title": "Guardians of the Galaxy",
+      "type": "film",
+      "year": 2014,
+      "runtime_min": 121,
+      "watchable": true
+    },
+    {
+      "id": "agent_carter_s1",
+      "title": "Agent Carter Season 1",
+      "type": "series_season",
+      "year": 2015,
+      "runtime_min": 349,
+      "watchable": true
+    },
+    {
+      "id": "avengers_age_of_ultron",
+      "title": "Avengers: Age of Ultron",
+      "type": "film",
+      "year": 2015,
+      "runtime_min": 141,
+      "watchable": true
+    },
+    {
+      "id": "ant_man",
+      "title": "Ant-Man",
+      "type": "film",
+      "year": 2015,
+      "runtime_min": 117,
+      "watchable": true
+    },
+    {
+      "id": "daredevil_s1",
+      "title": "Daredevil Season 1",
+      "type": "series_season",
+      "year": 2015,
+      "runtime_min": 700,
+      "watchable": true
+    },
+    {
+      "id": "jessica_jones_s1",
+      "title": "Jessica Jones Season 1",
+      "type": "series_season",
+      "year": 2015,
+      "runtime_min": 676,
+      "watchable": true
+    },
+    {
+      "id": "deadpool",
+      "title": "Deadpool",
+      "type": "film",
+      "year": 2016,
+      "runtime_min": 108,
+      "watchable": true
+    },
+    {
+      "id": "agent_carter_s2",
+      "title": "Agent Carter Season 2",
+      "type": "series_season",
+      "year": 2016,
+      "runtime_min": 445,
+      "watchable": true
+    },
+    {
+      "id": "captain_america_civil_war",
+      "title": "Captain America: Civil War",
+      "type": "film",
+      "year": 2016,
+      "runtime_min": 147,
+      "watchable": true
+    },
+    {
+      "id": "x_men_apocalypse",
+      "title": "X-Men: Apocalypse",
+      "type": "film",
+      "year": 2016,
+      "runtime_min": 144,
+      "watchable": true
+    },
+    {
+      "id": "doctor_strange",
+      "title": "Doctor Strange",
+      "type": "film",
+      "year": 2016,
+      "runtime_min": 115,
+      "watchable": true
+    },
+    {
+      "id": "daredevil_s2",
+      "title": "Daredevil Season 2",
+      "type": "series_season",
+      "year": 2016,
+      "runtime_min": 700,
+      "watchable": true
+    },
+    {
+      "id": "luke_cage_s1",
+      "title": "Luke Cage Season 1",
+      "type": "series_season",
+      "year": 2016,
+      "runtime_min": 734,
+      "watchable": true
+    },
+    {
+      "id": "logan",
+      "title": "Logan",
+      "type": "film",
+      "year": 2017,
+      "runtime_min": 137,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_homecoming",
+      "title": "Spider-Man: Homecoming",
+      "type": "film",
+      "year": 2017,
+      "runtime_min": 133,
+      "watchable": true
+    },
+    {
+      "id": "thor_ragnarok",
+      "title": "Thor: Ragnarok",
+      "type": "film",
+      "year": 2017,
+      "runtime_min": 130,
+      "watchable": true
+    },
+    {
+      "id": "guardians_of_the_galaxy_vol_2",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "type": "film",
+      "year": 2017,
+      "runtime_min": 136,
+      "watchable": true
+    },
+    {
+      "id": "iron_fist_s1",
+      "title": "Iron Fist Season 1",
+      "type": "series_season",
+      "year": 2017,
+      "runtime_min": 708,
+      "watchable": true
+    },
+    {
+      "id": "the_defenders",
+      "title": "The Defenders",
+      "type": "series_season",
+      "year": 2017,
+      "runtime_min": 400,
+      "watchable": true
+    },
+    {
+      "id": "punisher_s1",
+      "title": "The Punisher Season 1",
+      "type": "series_season",
+      "year": 2017,
+      "runtime_min": 692,
+      "watchable": true
+    },
+    {
+      "id": "black_panther",
+      "title": "Black Panther",
+      "type": "film",
+      "year": 2018,
+      "runtime_min": 134,
+      "watchable": true
+    },
+    {
+      "id": "avengers_infinity_war",
+      "title": "Avengers: Infinity War",
+      "type": "film",
+      "year": 2018,
+      "runtime_min": 149,
+      "watchable": true
+    },
+    {
+      "id": "deadpool_2",
+      "title": "Deadpool 2",
+      "type": "film",
+      "year": 2018,
+      "runtime_min": 119,
+      "watchable": true
+    },
+    {
+      "id": "ant_man_and_the_wasp",
+      "title": "Ant-Man and the Wasp",
+      "type": "film",
+      "year": 2018,
+      "runtime_min": 118,
+      "watchable": true
+    },
+    {
+      "id": "jessica_jones_s2",
+      "title": "Jessica Jones Season 2",
+      "type": "series_season",
+      "year": 2018,
+      "runtime_min": 676,
+      "watchable": true
+    },
+    {
+      "id": "luke_cage_s2",
+      "title": "Luke Cage Season 2",
+      "type": "series_season",
+      "year": 2018,
+      "runtime_min": 733,
+      "watchable": true
+    },
+    {
+      "id": "iron_fist_s2",
+      "title": "Iron Fist Season 2",
+      "type": "series_season",
+      "year": 2018,
+      "runtime_min": 544,
+      "watchable": true
+    },
+    {
+      "id": "daredevil_s3",
+      "title": "Daredevil Season 3",
+      "type": "series_season",
+      "year": 2018,
+      "runtime_min": 699,
+      "watchable": true
+    },
+    {
+      "id": "captain_marvel",
+      "title": "Captain Marvel",
+      "type": "film",
+      "year": 2019,
+      "runtime_min": 123,
+      "watchable": true
+    },
+    {
+      "id": "avengers_endgame",
+      "title": "Avengers: Endgame",
+      "type": "film",
+      "year": 2019,
+      "runtime_min": 181,
+      "watchable": true
+    },
+    {
+      "id": "x_men_dark_phoenix",
+      "title": "Dark Phoenix",
+      "type": "film",
+      "year": 2019,
+      "runtime_min": 113,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_far_from_home",
+      "title": "Spider-Man: Far From Home",
+      "type": "film",
+      "year": 2019,
+      "runtime_min": 129,
+      "watchable": true
+    },
+    {
+      "id": "punisher_s2",
+      "title": "The Punisher Season 2",
+      "type": "series_season",
+      "year": 2019,
+      "runtime_min": 692,
+      "watchable": true
+    },
+    {
+      "id": "jessica_jones_s3",
+      "title": "Jessica Jones Season 3",
+      "type": "series_season",
+      "year": 2019,
+      "runtime_min": 677,
+      "watchable": true
+    },
+    {
+      "id": "wandavision",
+      "title": "WandaVision",
+      "type": "series_season",
+      "year": 2021,
+      "runtime_min": 363,
+      "watchable": true
+    },
+    {
+      "id": "falcon_and_winter_soldier",
+      "title": "The Falcon and the Winter Soldier",
+      "type": "series_season",
+      "year": 2021,
+      "runtime_min": 330,
+      "watchable": true
+    },
+    {
+      "id": "black_widow",
+      "title": "Black Widow",
+      "type": "film",
+      "year": 2021,
+      "runtime_min": 134,
+      "watchable": true
+    },
+    {
+      "id": "loki_s1",
+      "title": "Loki Season 1",
+      "type": "series_season",
+      "year": 2021,
+      "runtime_min": 302,
+      "watchable": true
+    },
+    {
+      "id": "shang_chi",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "type": "film",
+      "year": 2021,
+      "runtime_min": 132,
+      "watchable": true
+    },
+    {
+      "id": "hawkeye",
+      "title": "Hawkeye",
+      "type": "series_season",
+      "year": 2021,
+      "runtime_min": 297,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_no_way_home",
+      "title": "Spider-Man: No Way Home",
+      "type": "film",
+      "year": 2021,
+      "runtime_min": 148,
+      "watchable": true
+    },
+    {
+      "id": "eternals",
+      "title": "Eternals",
+      "type": "film",
+      "year": 2021,
+      "runtime_min": 156,
+      "watchable": true
+    },
+    {
+      "id": "doctor_strange_multiverse_of_madness",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "type": "film",
+      "year": 2022,
+      "runtime_min": 126,
+      "watchable": true
+    },
+    {
+      "id": "ms_marvel",
+      "title": "Ms. Marvel",
+      "type": "series_season",
+      "year": 2022,
+      "runtime_min": 289,
+      "watchable": true
+    },
+    {
+      "id": "thor_love_and_thunder",
+      "title": "Thor: Love and Thunder",
+      "type": "film",
+      "year": 2022,
+      "runtime_min": 119,
+      "watchable": true
+    },
+    {
+      "id": "she_hulk",
+      "title": "She-Hulk: Attorney at Law",
+      "type": "series_season",
+      "year": 2022,
+      "runtime_min": 309,
+      "watchable": true
+    },
+    {
+      "id": "black_panther_wakanda_forever",
+      "title": "Black Panther: Wakanda Forever",
+      "type": "film",
+      "year": 2022,
+      "runtime_min": 161,
+      "watchable": true
+    },
+    {
+      "id": "moon_knight",
+      "title": "Moon Knight",
+      "type": "series_season",
+      "year": 2022,
+      "runtime_min": 303,
+      "watchable": true
+    },
+    {
+      "id": "werewolf_by_night",
+      "title": "Werewolf by Night",
+      "type": "special",
+      "year": 2022,
+      "runtime_min": 53,
+      "watchable": true
+    },
+    {
+      "id": "guardians_holiday_special",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "type": "special",
+      "year": 2022,
+      "runtime_min": 42,
+      "watchable": true
+    },
+    {
+      "id": "ant_man_quantumania",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "type": "film",
+      "year": 2023,
+      "runtime_min": 124,
+      "watchable": true
+    },
+    {
+      "id": "loki_s2",
+      "title": "Loki Season 2",
+      "type": "series_season",
+      "year": 2023,
+      "runtime_min": 313,
+      "watchable": true
+    },
+    {
+      "id": "the_marvels",
+      "title": "The Marvels",
+      "type": "film",
+      "year": 2023,
+      "runtime_min": 105,
+      "watchable": true
+    },
+    {
+      "id": "guardians_of_the_galaxy_vol_3",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "type": "film",
+      "year": 2023,
+      "runtime_min": 150,
+      "watchable": true
+    },
+    {
+      "id": "secret_invasion",
+      "title": "Secret Invasion",
+      "type": "series_season",
+      "year": 2023,
+      "runtime_min": 272,
+      "watchable": true
+    },
+    {
+      "id": "deadpool_and_wolverine",
+      "title": "Deadpool & Wolverine",
+      "type": "film",
+      "year": 2024,
+      "runtime_min": 128,
+      "watchable": true
+    },
+    {
+      "id": "echo",
+      "title": "Echo",
+      "type": "series_season",
+      "year": 2024,
+      "runtime_min": 215,
+      "watchable": true
+    },
+    {
+      "id": "agatha_all_along",
+      "title": "Agatha All Along",
+      "type": "series_season",
+      "year": 2024,
+      "runtime_min": 379,
+      "watchable": true
+    },
+    {
+      "id": "captain_america_brave_new_world",
+      "title": "Captain America: Brave New World",
+      "type": "film",
+      "year": 2025,
+      "runtime_min": 118,
+      "watchable": true
+    },
+    {
+      "id": "thunderbolts",
+      "title": "Thunderbolts*",
+      "type": "film",
+      "year": 2025,
+      "runtime_min": 127,
+      "watchable": true
+    },
+    {
+      "id": "fantastic_four_first_steps",
+      "title": "The Fantastic Four: First Steps",
+      "type": "film",
+      "year": 2025,
+      "runtime_min": 114,
+      "watchable": true
+    },
+    {
+      "id": "daredevil_born_again_s1",
+      "title": "Daredevil: Born Again Season 1",
+      "type": "series_season",
+      "year": 2025,
+      "runtime_min": 454,
+      "watchable": true
+    },
+    {
+      "id": "ironheart",
+      "title": "Ironheart",
+      "type": "series_season",
+      "year": 2025,
+      "runtime_min": 290,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_brand_new_day",
+      "title": "Spider-Man: Brand New Day",
+      "type": "film",
+      "year": 2026,
+      "runtime_min": 145,
+      "watchable": true
+    },
+    {
+      "id": "avengers_endgame_encore",
+      "title": "Avengers: Endgame Encore",
+      "type": "film",
+      "year": 2026,
+      "runtime_min": 183,
+      "watchable": true
+    },
+    {
+      "id": "visionquest",
+      "title": "VisionQuest",
+      "type": "series_season",
+      "year": 2026,
+      "runtime_min": 428,
+      "watchable": true
+    },
+    {
+      "id": "spider_man_brand_new_day_rerelease",
+      "title": "Spider-Man: [Brand New] Brand New Day",
+      "type": "film",
+      "year": 2026,
+      "runtime_min": 152,
+      "watchable": false
+    },
+    {
+      "id": "wonder_man",
+      "title": "Wonder Man",
+      "type": "series_season",
+      "year": 2026,
+      "runtime_min": 248,
+      "watchable": true
+    },
+    {
+      "id": "daredevil_born_again_s2",
+      "title": "Daredevil: Born Again Season 2",
+      "type": "series_season",
+      "year": 2026,
+      "runtime_min": 389,
+      "watchable": true
+    },
+    {
+      "id": "punisher_one_last_kill",
+      "title": "The Punisher: One Last Kill",
+      "type": "special",
+      "year": 2026,
+      "runtime_min": 50,
+      "watchable": true
+    }
+  ],
+  "lists": {
+    "Russo (Endgame 2019)": {
+      "title_ids": [
+        "avengers_endgame",
+        "loki_s1",
+        "loki_s2"
+      ],
+      "titles": 3,
+      "hours": 13.3,
+      "chars": 7,
+      "char_pct": 19,
+      "scenes": 0,
+      "plot_pct": 0
+    },
+    "Russo (Encore)": {
+      "title_ids": [
+        "avengers_endgame_encore",
+        "loki_s1",
+        "loki_s2"
+      ],
+      "titles": 3,
+      "hours": 13.3,
+      "chars": 7,
+      "char_pct": 19,
+      "scenes": 4,
+      "plot_pct": 57
+    },
+    "Disney": {
+      "title_ids": [
+        "x_men",
+        "x2",
+        "captain_america_first_avenger",
+        "avengers",
+        "avengers_infinity_war",
+        "avengers_endgame",
+        "loki_s1",
+        "shang_chi",
+        "spider_man_no_way_home",
+        "doctor_strange_multiverse_of_madness",
+        "black_panther_wakanda_forever",
+        "loki_s2",
+        "deadpool_and_wolverine",
+        "captain_america_brave_new_world",
+        "thunderbolts",
+        "fantastic_four_first_steps"
+      ],
+      "titles": 16,
+      "hours": 41.7,
+      "chars": 30,
+      "char_pct": 83,
+      "scenes": 2,
+      "plot_pct": 29
+    },
+    "All characters": {
+      "title_ids": [
+        "x_men_last_stand",
+        "fantastic_four_first_steps",
+        "captain_america_brave_new_world",
+        "thor_love_and_thunder",
+        "captain_america_first_avenger",
+        "ant_man_quantumania",
+        "thunderbolts",
+        "deadpool_and_wolverine",
+        "shang_chi",
+        "x2",
+        "black_panther_wakanda_forever",
+        "hawkeye",
+        "loki_s1"
+      ],
+      "titles": 13,
+      "hours": 33.1,
+      "chars": 34,
+      "char_pct": 94,
+      "scenes": 2,
+      "plot_pct": 29
+    },
+    "All plot": {
+      "title_ids": [
+        "fantastic_four_first_steps",
+        "thunderbolts",
+        "avengers_endgame_encore",
+        "visionquest"
+      ],
+      "titles": 4,
+      "hours": 14.2,
+      "chars": 16,
+      "char_pct": 44,
+      "scenes": 7,
+      "plot_pct": 100
+    },
+    "All characters + plot": {
+      "title_ids": [
+        "x_men_last_stand",
+        "fantastic_four_first_steps",
+        "captain_america_brave_new_world",
+        "thor_love_and_thunder",
+        "ant_man_quantumania",
+        "thunderbolts",
+        "deadpool_and_wolverine",
+        "shang_chi",
+        "x2",
+        "black_panther_wakanda_forever",
+        "avengers_endgame_encore",
+        "hawkeye",
+        "loki_s1",
+        "visionquest"
+      ],
+      "titles": 14,
+      "hours": 41.2,
+      "chars": 34,
+      "char_pct": 94,
+      "scenes": 7,
+      "plot_pct": 100
+    },
+    "Enough (80%)": {
+      "title_ids": [
+        "x_men_last_stand",
+        "fantastic_four_first_steps",
+        "captain_america_brave_new_world",
+        "thor_love_and_thunder",
+        "ant_man_quantumania",
+        "thunderbolts",
+        "black_panther_wakanda_forever",
+        "avengers_endgame_encore"
+      ],
+      "titles": 8,
+      "hours": 17.5,
+      "chars": 29,
+      "char_pct": 81,
+      "scenes": 6,
+      "plot_pct": 86
+    }
+  },
+  "scenes": [
+    {
+      "setup_id": "encore_loki_door",
+      "title_id": "avengers_endgame_encore",
+      "description": "Loki, in a TVA jacket, knocks on Steve and Peggy's door during their dance and offers to help them both",
+      "placement": "in_film"
+    },
+    {
+      "setup_id": "encore_doom_mask",
+      "title_id": "avengers_endgame_encore",
+      "description": "Doom forges his mask, set over the hammering sound that closes the original Endgame credits",
+      "placement": "post_credits"
+    },
+    {
+      "setup_id": "encore_doom_banner",
+      "title_id": "avengers_endgame_encore",
+      "description": "Doom comes to collect Bruce Banner, who has locked himself in an underground cell after Brand New Day",
+      "placement": "mid_credits"
+    },
+    {
+      "setup_id": "encore_tva_collapse",
+      "title_id": "avengers_endgame_encore",
+      "description": "At the TVA, Mobius, O.B. and Casey watch thousands of universes collide as the multiverse starts to collapse",
+      "placement": "mid_credits"
+    },
+    {
+      "setup_id": "visionquest_doom_wanda",
+      "title_id": "visionquest",
+      "description": "Doom lifts the rubble of Mount Wundagore and revives Wanda: 'Scarlet Witch, awaken. Your power will be mine'",
+      "placement": "post_credits"
+    },
+    {
+      "setup_id": "ff_doom_franklin",
+      "title_id": "fantastic_four_first_steps",
+      "description": "Four years later, Sue reads to Franklin; when she steps away, Doom appears beside the boy",
+      "placement": "mid_credits"
+    },
+    {
+      "setup_id": "thunderbolts_ff_ship",
+      "title_id": "thunderbolts",
+      "description": "Fourteen months later at Avengers Tower, the New Avengers detect an extra-dimensional ship with the Fantastic Four logo entering Earth's orbit",
+      "placement": "post_credits"
+    }
+  ]
+}

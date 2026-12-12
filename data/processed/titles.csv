@@ -1,0 +1,96 @@
+﻿title_id,title,type,year,studio,runtime_min,in_russo_list,in_disney_list,notes
+x_men,X-Men,film,2000,Fox,104,0,1,
+spider_man_2002,Spider-Man,film,2002,Sony,121,0,0,Sam Raimi trilogy (Tobey Maguire)
+x2,X2: X-Men United,film,2003,Fox,134,0,1,
+spider_man_2,Spider-Man 2,film,2004,Sony,127,0,0,Sam Raimi trilogy (Tobey Maguire)
+x_men_last_stand,X-Men: The Last Stand,film,2006,Fox,104,0,0,
+spider_man_3,Spider-Man 3,film,2007,Sony,139,0,0,Sam Raimi trilogy (Tobey Maguire)
+incredible_hulk,The Incredible Hulk,film,2008,Marvel,112,0,0,"Bruce Banner played by Edward Norton, not Mark Ruffalo"
+iron_man,Iron Man,film,2008,Marvel,126,0,0,
+x_men_origins_wolverine,X-Men Origins: Wolverine,film,2009,Fox,107,0,0,
+iron_man_2,Iron Man 2,film,2010,Marvel,124,0,0,
+thor,Thor,film,2011,Marvel,115,0,0,
+captain_america_first_avenger,Captain America: The First Avenger,film,2011,Marvel,124,0,1,
+x_men_first_class,X-Men: First Class,film,2011,Fox,132,0,0,"Younger versions of the X-Men, played by different actors"
+one_shot_consultant,Marvel One-Shot: The Consultant,short,2011,Marvel,4,0,0,
+one_shot_thors_hammer,Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer,short,2011,Marvel,4,0,0,
+avengers,The Avengers,film,2012,Marvel,143,0,1,
+one_shot_item_47,Marvel One-Shot: Item 47,short,2012,Marvel,12,0,0,
+thor_dark_world,Thor: The Dark World,film,2013,Marvel,112,0,0,
+the_wolverine,The Wolverine,film,2013,Fox,126,0,0,
+iron_man_3,Iron Man 3,film,2013,Marvel,130,0,0,
+one_shot_agent_carter,Marvel One-Shot: Agent Carter,short,2013,Marvel,15,0,0,
+captain_america_winter_soldier,Captain America: The Winter Soldier,film,2014,Marvel,136,0,0,
+x_men_days_of_future_past,X-Men: Days of Future Past,film,2014,Fox,132,0,0,
+agents_of_shield_s2,Agents of S.H.I.E.L.D. Season 2,series_season,2014,Marvel,946,0,0,"Marvel Television, aired on ABC. Runtime is an estimate (22 episodes at about 43 minutes); episode lengths not summed one by one"
+one_shot_all_hail_the_king,Marvel One-Shot: All Hail the King,short,2014,Marvel,14,0,0,
+guardians_of_the_galaxy,Guardians of the Galaxy,film,2014,Marvel,121,0,0,
+agent_carter_s1,Agent Carter Season 1,series_season,2015,Marvel,349,0,0,"Marvel Television, aired on ABC. 8 episodes"
+avengers_age_of_ultron,Avengers: Age of Ultron,film,2015,Marvel,141,0,0,
+ant_man,Ant-Man,film,2015,Marvel,117,0,0,
+daredevil_s1,Daredevil Season 1,series_season,2015,Marvel,700,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+jessica_jones_s1,Jessica Jones Season 1,series_season,2015,Marvel,676,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+deadpool,Deadpool,film,2016,Fox,108,0,0,
+agent_carter_s2,Agent Carter Season 2,series_season,2016,Marvel,445,0,0,"Marvel Television, aired on ABC. 10 episodes"
+captain_america_civil_war,Captain America: Civil War,film,2016,Marvel,147,0,0,
+x_men_apocalypse,X-Men: Apocalypse,film,2016,Fox,144,0,0,"Younger versions of the X-Men, played by different actors"
+doctor_strange,Doctor Strange,film,2016,Marvel,115,0,0,
+daredevil_s2,Daredevil Season 2,series_season,2016,Marvel,700,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+luke_cage_s1,Luke Cage Season 1,series_season,2016,Marvel,734,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+logan,Logan,film,2017,Fox,137,0,0,
+spider_man_homecoming,Spider-Man: Homecoming,film,2017,Sony,133,0,0,Sony and Marvel Studios co-production; part of the MCU
+thor_ragnarok,Thor: Ragnarok,film,2017,Marvel,130,0,0,
+guardians_of_the_galaxy_vol_2,Guardians of the Galaxy Vol. 2,film,2017,Marvel,136,0,0,
+iron_fist_s1,Iron Fist Season 1,series_season,2017,Marvel,708,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+the_defenders,The Defenders,series_season,2017,Marvel,400,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. 8 episodes"
+punisher_s1,The Punisher Season 1,series_season,2017,Marvel,692,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+black_panther,Black Panther,film,2018,Marvel,134,0,0,
+avengers_infinity_war,Avengers: Infinity War,film,2018,Marvel,149,0,1,
+deadpool_2,Deadpool 2,film,2018,Fox,119,0,0,
+ant_man_and_the_wasp,Ant-Man and the Wasp,film,2018,Marvel,118,0,0,
+jessica_jones_s2,Jessica Jones Season 2,series_season,2018,Marvel,676,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+luke_cage_s2,Luke Cage Season 2,series_season,2018,Marvel,733,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+iron_fist_s2,Iron Fist Season 2,series_season,2018,Marvel,544,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+daredevil_s3,Daredevil Season 3,series_season,2018,Marvel,699,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+captain_marvel,Captain Marvel,film,2019,Marvel,123,0,0,
+avengers_endgame,Avengers: Endgame,film,2019,Marvel,181,1,1,"Original 2019 cut. Russo said the Encore scenes will not be shown in Doomsday, so his pick is this cut"
+x_men_dark_phoenix,Dark Phoenix,film,2019,Fox,113,0,0,"Younger versions of the X-Men, played by different actors"
+spider_man_far_from_home,Spider-Man: Far From Home,film,2019,Sony,129,0,0,Sony and Marvel Studios co-production; part of the MCU
+punisher_s2,The Punisher Season 2,series_season,2019,Marvel,692,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+jessica_jones_s3,Jessica Jones Season 3,series_season,2019,Marvel,677,0,0,"Marvel Television series for Netflix (Defenders Saga), on Marvel's official MCU timeline. Runtime is an estimate: the series total split evenly by episode count"
+wandavision,WandaVision,series_season,2021,Marvel,363,0,0,9 episodes
+falcon_and_winter_soldier,The Falcon and the Winter Soldier,series_season,2021,Marvel,330,0,0,6 episodes
+black_widow,Black Widow,film,2021,Marvel,134,0,0,
+loki_s1,Loki Season 1,series_season,2021,Marvel,302,1,1,"6 episodes. Russo and Disney both name ""Loki"" without a season, so both seasons are marked"
+shang_chi,Shang-Chi and the Legend of the Ten Rings,film,2021,Marvel,132,0,1,
+hawkeye,Hawkeye,series_season,2021,Marvel,297,0,0,6 episodes
+spider_man_no_way_home,Spider-Man: No Way Home,film,2021,Sony,148,0,1,Sony and Marvel Studios co-production; part of the MCU
+eternals,Eternals,film,2021,Marvel,156,0,0,
+doctor_strange_multiverse_of_madness,Doctor Strange in the Multiverse of Madness,film,2022,Marvel,126,0,1,
+ms_marvel,Ms. Marvel,series_season,2022,Marvel,289,0,0,6 episodes
+thor_love_and_thunder,Thor: Love and Thunder,film,2022,Marvel,119,0,0,
+she_hulk,She-Hulk: Attorney at Law,series_season,2022,Marvel,309,0,0,9 episodes
+black_panther_wakanda_forever,Black Panther: Wakanda Forever,film,2022,Marvel,161,0,1,
+moon_knight,Moon Knight,series_season,2022,Marvel,303,0,0,6 episodes
+werewolf_by_night,Werewolf by Night,special,2022,Marvel,53,0,0,Marvel Studios Special Presentation
+guardians_holiday_special,The Guardians of the Galaxy Holiday Special,special,2022,Marvel,42,0,0,Marvel Studios Special Presentation
+ant_man_quantumania,Ant-Man and the Wasp: Quantumania,film,2023,Marvel,124,0,0,
+loki_s2,Loki Season 2,series_season,2023,Marvel,313,1,1,6 episodes
+the_marvels,The Marvels,film,2023,Marvel,105,0,0,
+guardians_of_the_galaxy_vol_3,Guardians of the Galaxy Vol. 3,film,2023,Marvel,150,0,0,
+secret_invasion,Secret Invasion,series_season,2023,Marvel,272,0,0,6 episodes
+deadpool_and_wolverine,Deadpool & Wolverine,film,2024,Marvel,128,0,1,Produced by Marvel Studios and released by 20th Century Studios
+echo,Echo,series_season,2024,Marvel,215,0,0,5 episodes
+agatha_all_along,Agatha All Along,series_season,2024,Marvel,379,0,0,9 episodes
+captain_america_brave_new_world,Captain America: Brave New World,film,2025,Marvel,118,0,1,
+thunderbolts,Thunderbolts*,film,2025,Marvel,127,0,1,
+fantastic_four_first_steps,The Fantastic Four: First Steps,film,2025,Marvel,114,0,1,
+daredevil_born_again_s1,Daredevil: Born Again Season 1,series_season,2025,Marvel,454,0,0,9 episodes
+ironheart,Ironheart,series_season,2025,Marvel,290,0,0,"6 episodes. Runtime is an estimate: episodes 1 to 4 run about 43, 50, 55 and 50 minutes; episodes 5 and 6 not confirmed one by one"
+spider_man_brand_new_day,Spider-Man: Brand New Day,film,2026,Sony,145,0,0,Sony and Marvel Studios co-production. Theatrical cut reported at 2h25m; AMC listed 150 minutes before release
+avengers_endgame_encore,Avengers: Endgame Encore,film,2026,Marvel,183,0,0,Sept 2026 re-release with new Doomsday scenes. 183 minutes is the BBFC standard version; IMAX and Infinity Vision screenings run about 186 minutes
+visionquest,VisionQuest,series_season,2026,Marvel,428,0,0,8 episodes
+spider_man_brand_new_day_rerelease,Spider-Man: [Brand New] Brand New Day,film,2026,Sony,152,0,0,"Dec 4, 2026 re-release with new scenes, including a Doomsday post-credits scene. Runtime is an estimate: reports say 7 to 10 minutes were added to the 145-minute cut"
+wonder_man,Wonder Man,series_season,2026,Marvel,248,0,0,"8 episodes. Trevor Slattery links it to Iron Man 3 and Shang-Chi, but he is not one of the 48 characters"
+daredevil_born_again_s2,Daredevil: Born Again Season 2,series_season,2026,Marvel,389,0,0,8 episodes
+punisher_one_last_kill,The Punisher: One Last Kill,special,2026,Marvel,50,0,0,Marvel Television Special Presentation. 50 minutes as listed on Disney+
